@@ -1,3 +1,13 @@
 {
-  "java.compile.nullAnalysis.mode": "automatic"
+  "java.compile.nullAnalysis.mode": "automatic",
+
+  "java.project.resourceFilters": [
+  "node_modules",
+  ".git"
+],
+"java.import.exclusions": [
+    "**/node_modules/**"
+  ]
 }
+
+
